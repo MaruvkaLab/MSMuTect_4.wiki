@@ -3,7 +3,7 @@
 ### PIP  
 `pip3 install msmutect` (not on pypi yet; this will not work yet)     
 ### Github  
-Note: Cython must be preinstalled; if it is not, run:  pip3 install Cython
+Note: Cython must be preinstalled; if it is not, run:  `pip3 install Cython`    
 `git clone https://github.com/MaruvkaLab/MSMuTect_0.5`    
 `cd MSMuTect_0.5`    
 `sh rename.sh`    
